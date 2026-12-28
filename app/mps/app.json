@@ -1,0 +1,15 @@
+{
+  "name": "Monster Pet",
+  "id": "com.x6x3.monsterpetshop64",
+  "main": "0x13bb1",
+  "view": [568, 320],
+  "scale": 2,
+  "model": "iPhone5,1",
+  "skip": ["0x1ec8cc", "0x254398"],
+  "drop": [
+    ["0x1ef7a4", "0x1f6c78"],
+    ["0x1f8d40", "0x1fdd98"],
+    ["0x2010e4", "0x242668"],
+    ["0x2d1980", "0x322000"]
+  ]
+}
