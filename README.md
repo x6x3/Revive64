@@ -46,3 +46,7 @@ Make a folder in `app` with two files:
 - `fix.c` has the functions you replaced
 
 Copy `app/mps` and start from there. Expect to add missing system calls in `rt`.
+
+## License
+
+GPL-3.0. If you share a changed version, share its code too.
